@@ -32,6 +32,6 @@
 
 ---
 
-## Cedits
+## Credits
 This project was built by following a tutorial from [Codesistency](https://www.youtube.com/watch?v=kAiX0itnonM&t=52s).  
 I customized parts of it while learning.
